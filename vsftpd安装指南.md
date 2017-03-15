@@ -1,8 +1,7 @@
 
-
 步骤：
-1.新建用户，并设置其工作目录。设置777权限。
-2.配置vsftpd.conf。
+1 新建用户，并设置其工作目录。设置777权限。
+2 配置vsftpd.conf。
 listen=YES
 anonymous_enable=NO
 local_enable=YES
